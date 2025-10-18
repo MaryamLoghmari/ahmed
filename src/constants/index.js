@@ -65,22 +65,22 @@ export const navItems = [
 const bentoSocialLinks = [
   {
     name: "Facebook",
-    href: "https://www.facebook.com/share/17SCUrdPFZ/",
+    href: "https://www.facebook.com/Mal3k69?mibextid=wwXIfr&rdid=6ZbCjMLaxmxSlFOi&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1AaeAKMGRV%2F%3Fmibextid%3DwwXIfr",
     icon: fb,
   },
   {
     name: "Instagram",
-    href: "https://www.instagram.com/othman_jedidi?igsh=eHFyMG9rYjRpbXY1",
+    href: "https://www.instagram.com/malek_ltf?igsh=MWFxb2V5ZHpienFxbg%3D%3D&utm_source=qr",
     icon: insta,
   },
   {
     name: "LinkedIn",
-    href: "https://tn.linkedin.com/in/othman-jedidi-7128a3219",
+    href: "https://tn.linkedin.com/in/malek-ltaief-363a9a364",
     icon: Linked,
   },
   {
     name: "WhatsApp",
-    href: "https://wa.me/21693430878",
+    href: "https://wa.me/21655834120",
     icon: WhatsApp,
   },
 ];
@@ -221,10 +221,10 @@ export const technologies = [
 ];
 export const myProjects = [
   {
-    title: 'Mini- Drone',
-    desc: 'This project develops a quadcopter using an ESP32, controlled via smartphone over Wi-Fi. The MPU6050 sensor measures motion and orientation. A PID algorithm stabilizes the drone by adjusting motor speeds.',
+    title: 'Robotic Arm',
+    desc: 'This project focuses on designing a robotic arm system for automated part transfer between two workstations. The arm is driven by a DC motor and gear reducers, enabling two simultaneous rotations: one around a fixed horizontal axis and another around a rotating axis in a vertical plane. The mechanism includes a base, pivoting supports, bevel gears, sliders, and springs to ensure precise movement and positioning. The robotic arm is capable of gripping hollow cylindrical parts at station P1 and accurately placing them at station P2, improving efficiency and reducing manual handling in industrial processes.',
     subdesc:
-        '  The system ensures smooth and balanced flight.',
+        ' ',
     href: 'https://github.com/medihebtbessi/speedyGoPIDev.git',
     texture: [
       tttttttt,
@@ -241,10 +241,10 @@ export const myProjects = [
     ],
   },
   {
-    title: 'Assisted Solar Panel',
-    desc: 'The Assisted Solar Panel Project aims to develop a hybrid solar energy system that combines photovoltaic or thermal panels with an auxiliary power source, such as electricity, batteries, or a smart control system. This assistance improves the panel’s efficiency and ensures continuous energy production, even in low-sunlight conditions. The project focuses on optimizing energy conversion, reducing reliance on traditional energy sources, and promoting sustainable, reliable power generation.',
+    title: 'AI Assisted Fire Fighter Robot',
+    desc: 'This project introduces an AI-powered firefighter robot designed to detect, analyze, and combat fires autonomously. Using advanced sensors and computer vision, the robot can identify fire sources, assess risk levels, and plan optimal routes for safe navigation. Integrated AI algorithms enable real-time decision-making, allowing the robot to deploy extinguishing agents effectively while avoiding obstacles. Remote monitoring and control via IoT ensure enhanced safety and efficiency during emergency operations.',
     subdesc:
-        ' Easy to use and portable, it is ideal for workshops, laboratories, and educational projects.left arrowright arrow',
+        '',
     href: 'https://github.com/medazizdhaya26/esprit.git',
     texture: [
      azerty
