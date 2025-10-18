@@ -65,22 +65,22 @@ export const navItems = [
 const bentoSocialLinks = [
   {
     name: "Facebook",
-    href: "https://www.facebook.com/Mal3k69?mibextid=wwXIfr&rdid=6ZbCjMLaxmxSlFOi&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1AaeAKMGRV%2F%3Fmibextid%3DwwXIfr",
+    href: "https://www.facebook.com/asma.mft",
     icon: fb,
   },
   {
     name: "Instagram",
-    href: "https://www.instagram.com/malek_ltf?igsh=MWFxb2V5ZHpienFxbg%3D%3D&utm_source=qr",
+    href: "https://www.instagram.com/meftaaahh/?next=%2F",
     icon: insta,
   },
   {
     name: "LinkedIn",
-    href: "https://tn.linkedin.com/in/malek-ltaief-363a9a364",
+    href: "https://www.linkedin.com/in/meftah-asma-91b52138b/",
     icon: Linked,
   },
   {
     name: "WhatsApp",
-    href: "https://wa.me/21655834120",
+    href: "https://wa.me/21696041511",
     icon: WhatsApp,
   },
 ];
@@ -221,8 +221,8 @@ export const technologies = [
 ];
 export const myProjects = [
   {
-    title: 'Robotic Arm',
-    desc: 'This project focuses on designing a robotic arm system for automated part transfer between two workstations. The arm is driven by a DC motor and gear reducers, enabling two simultaneous rotations: one around a fixed horizontal axis and another around a rotating axis in a vertical plane. The mechanism includes a base, pivoting supports, bevel gears, sliders, and springs to ensure precise movement and positioning. The robotic arm is capable of gripping hollow cylindrical parts at station P1 and accurately placing them at station P2, improving efficiency and reducing manual handling in industrial processes.',
+    title: 'Firefighting Robot',
+    desc: 'The Firefighting Robot is an autonomous system designed to detect and extinguish fires safely and efficiently. Equipped with flame, smoke, and temperature sensors, it identifies fire sources in real time and navigates toward them using obstacle-avoidance technology. Once at the target, it activates a water or CO₂ spray to suppress the flames. Controlled by a microcontroller, the robot can function autonomously or via remote control. This project highlights skills in embedded systems, sensor integration, and robotics, aimed at improving safety and reducing human risk in hazardous environments.',
     subdesc:
         ' ',
     href: 'https://github.com/medihebtbessi/speedyGoPIDev.git',
@@ -241,8 +241,8 @@ export const myProjects = [
     ],
   },
   {
-    title: 'AI Assisted Fire Fighter Robot',
-    desc: 'This project introduces an AI-powered firefighter robot designed to detect, analyze, and combat fires autonomously. Using advanced sensors and computer vision, the robot can identify fire sources, assess risk levels, and plan optimal routes for safe navigation. Integrated AI algorithms enable real-time decision-making, allowing the robot to deploy extinguishing agents effectively while avoiding obstacles. Remote monitoring and control via IoT ensure enhanced safety and efficiency during emergency operations.',
+    title: 'Radar System',
+    desc: 'The Radar System is a detection and ranging project designed to locate and track objects within a defined area. It uses an ultrasonic sensor mounted on a servo motor to continuously scan its surroundings, while an Arduino or ESP32 processes distance data and displays it on a visual interface, such as a radar-like screen. This project highlights skills in signal processing, sensor integration, and real-time data visualization, demonstrating the ability to design practical electronic systems for object detection and monitoring.',
     subdesc:
         '',
     href: 'https://github.com/medazizdhaya26/esprit.git',

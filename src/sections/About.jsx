@@ -18,7 +18,7 @@ const About = () => {
         <TitleHeader
           title="About Me"
           number="01"
-          text="passionate mechatronics engineering student
+          text="Passionate industrial electronics enginnering student
 "
         />
         <div className="md:mt-20 mt-10">
@@ -37,9 +37,9 @@ const About = () => {
                 {/* Text */}
                 <div className="mt-5 md:mt-0">
                   <h1 className="text-blue-50 md:text-5xl text-3xl">
-LTAIEF Malek               </h1>
+MEFTAH Asma            </h1>
                   <p className="md:text-xl mt-2">
-I’m a passionate mechatronics engineering student at ENISO in Tunisia and an active member of JEENISo with a strong interest in robotics, automation, and intelligent systems. I enjoy combining mechanics, electronics, and programming to create innovative solutions, and I’m always eager to learn new technologies and work on projects that challenge my creativity and technical skills.                  </p>
+I'm a first year industrial electronics at ENISO in Tunisiaand an active member of JENNISo. with passion and ambitions to develop my hard as well as my soft skills in electronics hardware and software , embedded systems                  </p>
                 </div>
               </div>
 
