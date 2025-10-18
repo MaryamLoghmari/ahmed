@@ -65,22 +65,22 @@ export const navItems = [
 const bentoSocialLinks = [
   {
     name: "Facebook",
-    href: "https://www.facebook.com/maryam.loghmari.2025?rdid=NAT3dcq0IJrEC1Lw&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1BKYR3pGtQ%2F#",
+    href: "https://www.facebook.com/share/17SCUrdPFZ/",
     icon: fb,
   },
   {
     name: "Instagram",
-    href: "https://www.instagram.com/maryam_loghmari/",
+    href: "https://www.instagram.com/othman_jedidi?igsh=eHFyMG9rYjRpbXY1",
     icon: insta,
   },
   {
     name: "LinkedIn",
-    href: "https://www.linkedin.com/in/maryam-loghmari-maryam-221478382/",
+    href: "https://tn.linkedin.com/in/othman-jedidi-7128a3219",
     icon: Linked,
   },
   {
     name: "WhatsApp",
-    href: "https://wa.me/21623403068",
+    href: "https://wa.me/21693430878",
     icon: WhatsApp,
   },
 ];
@@ -241,8 +241,8 @@ export const myProjects = [
     ],
   },
   {
-    title: 'Mini Manual Hydraulic Press',
-    desc: 'The mini manual hydraulic press is a compact and durable tool used for small pressing, bending, or forming tasks. It operates with a hand pump that generates hydraulic pressure, providing strong force with minimal effort.Easy to use and portable, it is ideal for workshops, laboratories, and educational projects.left arrowright arrow',
+    title: 'Assisted Solar Panel',
+    desc: 'The Assisted Solar Panel Project aims to develop a hybrid solar energy system that combines photovoltaic or thermal panels with an auxiliary power source, such as electricity, batteries, or a smart control system. This assistance improves the panel’s efficiency and ensures continuous energy production, even in low-sunlight conditions. The project focuses on optimizing energy conversion, reducing reliance on traditional energy sources, and promoting sustainable, reliable power generation.',
     subdesc:
         ' Easy to use and portable, it is ideal for workshops, laboratories, and educational projects.left arrowright arrow',
     href: 'https://github.com/medazizdhaya26/esprit.git',
