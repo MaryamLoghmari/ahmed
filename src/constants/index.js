@@ -65,22 +65,22 @@ export const navItems = [
 const bentoSocialLinks = [
   {
     name: "Facebook",
-    href: "https://www.facebook.com/asma.mft",
+    href: "https://www.facebook.com/share/1CUwfr4btG/",
     icon: fb,
   },
   {
     name: "Instagram",
-    href: "https://www.instagram.com/meftaaahh/?next=%2F",
+    href: "https://www.instagram.com/ahmed.cherif_?igsh=MWJ5bHF4YW4waHY0Mg==",
     icon: insta,
   },
   {
     name: "LinkedIn",
-    href: "https://www.linkedin.com/in/meftah-asma-91b52138b/",
+    href: "https://www.linkedin.com/in/ahmed-cherif-a1b9b1324?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
     icon: Linked,
   },
   {
     name: "WhatsApp",
-    href: "https://wa.me/21696041511",
+    href: "https://wa.me/21699620219",
     icon: WhatsApp,
   },
 ];
@@ -221,8 +221,8 @@ export const technologies = [
 ];
 export const myProjects = [
   {
-    title: 'Firefighting Robot',
-    desc: 'The Firefighting Robot is an autonomous system designed to detect and extinguish fires safely and efficiently. Equipped with flame, smoke, and temperature sensors, it identifies fire sources in real time and navigates toward them using obstacle-avoidance technology. Once at the target, it activates a water or CO₂ spray to suppress the flames. Controlled by a microcontroller, the robot can function autonomously or via remote control. This project highlights skills in embedded systems, sensor integration, and robotics, aimed at improving safety and reducing human risk in hazardous environments.',
+    title: 'Pedal Position to Requested Torque',
+    desc: 'This project focuses on simulating a simplified Pedal ECU that converts the driver s pedal position into a requested torque for the engine. This torque request is then used by other ECUs (engine, owertrain) to regulate the vehicles performance. By modeling the pedal input signal and translating it into a proportional torque request, students will gain practical experience in representing driver commands, transmitting them over CAN, and visualizing them in CANoe.',
     subdesc:
         ' ',
     href: 'https://github.com/medihebtbessi/speedyGoPIDev.git',
@@ -241,8 +241,8 @@ export const myProjects = [
     ],
   },
   {
-    title: 'Radar System',
-    desc: 'The Radar System is a detection and ranging project designed to locate and track objects within a defined area. It uses an ultrasonic sensor mounted on a servo motor to continuously scan its surroundings, while an Arduino or ESP32 processes distance data and displays it on a visual interface, such as a radar-like screen. This project highlights skills in signal processing, sensor integration, and real-time data visualization, demonstrating the ability to design practical electronic systems for object detection and monitoring.',
+    title: 'Analysis of Automotive Radar Signals',
+    desc: 'Automotive radars, commonly employed in Advanced Driver Assistance Systems (ADAS) such as obstacle detection and adaptive cruise control, utilize the Doppler effect to accurately determine the distance and relative velocity of surrounding objects.',
     subdesc:
         '',
     href: 'https://github.com/medazizdhaya26/esprit.git',
